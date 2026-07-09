@@ -2,4 +2,8 @@
 
 ## Authentication Methods
 
-API Key based authentication is supported.
+API Key authentication is supported.
+
+Every request must include
+
+Authorization: ApiKey YOUR_API_KEY
